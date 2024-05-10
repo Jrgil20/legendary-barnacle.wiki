@@ -1,6 +1,5 @@
 Welcome to the legendary-barnacle wiki!
 
-Sistema de inicio de sesión básico utilizando HTML, CSS y JavaScript con Express.js en el lado del servidor. 
 pasos generales:
 
 1. **Trae la plantilla del servidor**
